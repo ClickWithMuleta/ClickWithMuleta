@@ -34,11 +34,13 @@ I enjoy transforming complex problems into reliable, scalable, and user-focused 
 
 ### 🚀 Selected Projects
 
-#### [MoiBirr](https://moibirr.onrender.com/)
+#### MoiBirr
 
 An intelligent personal finance and cashflow management platform designed to help users understand spending patterns, forecast expenses, detect anomalies, and make better financial decisions.
 
 **Technologies:** Django, React, PostgreSQL, LightGBM, Isolation Forest, KMeans, Scikit-learn.
+
+[Live Demo](https://moibirr.onrender.com/)
 
 #### eHospital for Harar City
 

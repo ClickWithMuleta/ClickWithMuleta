@@ -2,14 +2,14 @@
 
 ### Software Developer | Python & Django | React | AI/ML
 
-Software Developer with 2+ years of professional experience building web applications, backend systems, and intelligent software solutions.
+Software Developer with 2+ years of professional experience building web applications, backend systems and intelligent software solutions.
 
 I enjoy transforming complex problems into reliable, scalable, and user-focused applications.
 
-- 💼 Software Developer.
-- 🎓 BSc in Computer Science.
+- 💼 Software Developer at INSA.
+- 🎓 BSc in Computer Science from Haramaya University.
 - 🚀 Founder and Creator of **MoiBirr**, an AI-powered personal finance and cashflow management platform.
-- 💻 Focused on Backend Engineering, Full-Stack Development, and Applied Machine Learning.
+- 💻 Focused on Backend Engineering, Full-Stack Development and Applied Machine Learning.
 - 🌱 Continuously learning, building, and improving software engineering practices.
 
 🌐 **Portfolio:** [muleta-portfolio.pages.dev](https://muleta-portfolio.pages.dev)
@@ -26,7 +26,7 @@ I enjoy transforming complex problems into reliable, scalable, and user-focused 
 
 **Databases:** PostgreSQL, MySQL, MongoDB, SQLite
 
-**AI & Machine Learning:** Scikit-learn, LightGBM, Predictive Analytics, Recommendation Systems
+**AI & Machine Learning:** Scikit-learn, LightGBM, Isolation Forest, KMeans, Predictive Analytics, Recommendation Systems
 
 **Tools & Technologies:** Git, GitHub, Docker, Linux, Postman
 
@@ -34,23 +34,23 @@ I enjoy transforming complex problems into reliable, scalable, and user-focused 
 
 ### 🚀 Selected Projects
 
-#### MoiBirr — AI-Powered Financial Intelligence Platform
+#### MoiBirr
 
 An intelligent personal finance and cashflow management platform designed to help users understand spending patterns, forecast expenses, detect anomalies, and make better financial decisions.
 
-**Technologies:** Django, React, PostgreSQL, LightGBM, Scikit-learn.
+**Technologies:** Django, React, PostgreSQL, LightGBM, Isolation Forest, KMeans, Scikit-learn.
 
-#### eHospital — Healthcare Management System
+#### eHospital for Harar City
 
 A healthcare management solution featuring patient management, doctor recommendations, payment integration, and telemedicine capabilities.
 
-**Technologies:** Django, PostgreSQL, Machine Learning.
+**Technologies:** Django, SQLite, TF-IDF, Logistic Regression.
 
 #### Accessories Management System
 
 An inventory management solution supporting stock tracking, accessory allocation, and departmental requisition workflows.
 
-**Technologies:** Python, MySQL, Database Management.
+**Technologies:** PHP, MySQL.
 
 *Some project source code is maintained in private repositories.*
 

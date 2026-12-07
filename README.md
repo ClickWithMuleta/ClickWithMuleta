@@ -34,7 +34,7 @@ I enjoy transforming complex problems into reliable, scalable, and user-focused 
 
 ### 🚀 Selected Projects
 
-#### MoiBirr
+#### [MoiBirr](https://moibirr.onrender.com/)
 
 An intelligent personal finance and cashflow management platform designed to help users understand spending patterns, forecast expenses, detect anomalies, and make better financial decisions.
 

@@ -54,7 +54,7 @@ An inventory management solution supporting stock tracking, accessory allocation
 
 **Technologies:** PHP, MySQL.
 
-*Some project source code is maintained in private repositories.*
+*Others project source code is maintained in private repositories.*
 
 ---
 

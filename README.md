@@ -38,7 +38,14 @@ I enjoy transforming complex problems into reliable, scalable, and user-focused 
 
 An intelligent personal finance and cashflow management platform designed to help users understand spending patterns, forecast expenses, detect anomalies, and make better financial decisions.
 
-**Technologies:** Django, React, PostgreSQL, LightGBM, Isolation Forest, KMeans, Scikit-learn.
+[![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=python&logoColor=white)](https://lightgbm.readthedocs.io/)
+[![IsolationForest](https://img.shields.io/badge/Isolation%20Forest-1F2937?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.IsolationForest.html)
+[![K-Means](https://img.shields.io/badge/K--Means-1F2937?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html)
+
 
 [Live Demo](https://moibirr.onrender.com/)
 
@@ -46,13 +53,17 @@ An intelligent personal finance and cashflow management platform designed to hel
 
 A healthcare management solution featuring patient management, doctor recommendations, payment integration, and telemedicine capabilities.
 
-**Technologies:** Django, SQLite, TF-IDF, Logistic Regression.
+[![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![TF-IDF](https://img.shields.io/badge/TF--IDF-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html)
+[![Logistic Regression](https://img.shields.io/badge/Logistic%20Regression-1F2937?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 
 #### Accessories Management System
 
 An inventory management solution supporting stock tracking, accessory allocation, and departmental requisition workflows.
 
-**Technologies:** PHP, MySQL.
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
 
 *Others project source code is maintained in private repositories.*
 

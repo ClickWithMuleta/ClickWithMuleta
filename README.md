@@ -49,7 +49,7 @@ An intelligent personal finance and cashflow management platform designed to hel
 
 [Live Demo](https://moibirr.onrender.com/)
 
-#### eHospital for Harar City
+#### eHospital for Harar City | Final Year Project
 
 A healthcare management solution featuring patient management, doctor recommendations, payment integration, and telemedicine capabilities.
 
@@ -58,14 +58,14 @@ A healthcare management solution featuring patient management, doctor recommenda
 [![TF-IDF](https://img.shields.io/badge/TF--IDF-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html)
 [![Logistic Regression](https://img.shields.io/badge/Logistic%20Regression-1F2937?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 
-#### Accessories Management System
+#### Accessories Management System | Internship Project
 
 An inventory management solution supporting stock tracking, accessory allocation, and departmental requisition workflows.
 
 [![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
 
-*Others project source code is maintained in private repositories.*
+*Some project source code is maintained in private repositories.*
 
 ---
 

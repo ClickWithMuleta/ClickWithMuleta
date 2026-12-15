@@ -12,7 +12,11 @@ I enjoy transforming complex problems into reliable, scalable, and user-focused 
 - 💻 Focused on Backend Engineering, Full-Stack Development and Applied Machine Learning.
 - 🌱 Continuously learning, building, and improving software engineering practices.
 
-🌐 **Portfolio:** [muleta-portfolio.pages.dev](https://muleta-portfolio.pages.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=googlechrome&logoColor=white)](https://muleta-portfolio.pages.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzlNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzdaIi8+PC9zdmc+)](https://www.linkedin.com/in/muletasisay)
+[![Website](https://img.shields.io/badge/Website-2563EB?style=flat-square&logo=google-earth&logoColor=white)](https://moibirr.onrender.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ClickWithMuleta)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:muletasis12@gmail.com)
 
 ---
 
@@ -73,7 +77,7 @@ An inventory management solution supporting stock tracking, accessory allocation
 
 I'm interested in meaningful software projects, engineering collaboration, and opportunities to build practical technology solutions.
 
-- 🌐 [Portfolio Website](https://muleta-portfolio.pages.dev)
-- 💻 [GitHub](https://github.com/ClickWithMuleta)
-- 💼 [LinkedIn](https://www.linkedin.com/in/muletasisay/)
+- 🌐 Portfolio Website: https://muleta-portfolio.pages.dev
+- 💻 GitHub: https://github.com/ClickWithMuleta
+- 💼 LinkedIn: https://www.linkedin.com/in/muletasisay
 - 📧 Email: muletasis12@gmail.com

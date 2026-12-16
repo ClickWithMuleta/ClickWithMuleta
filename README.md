@@ -1,7 +1,7 @@
 # Hi, I'm Muleta Sisay 👋
 
-### Software Developer | Python & Django | React | AI/ML
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&height=40&lines=Software+Developer+%7C+Python+%26+Django+%7C+React+%7C+AI%2FML" alt="Software Developer | Python & Django | React | AI/ML" />
+  
 Software Developer with 2+ years of professional experience building web applications, backend systems and intelligent software solutions.
 
 I enjoy transforming complex problems into reliable, scalable, and user-focused applications.

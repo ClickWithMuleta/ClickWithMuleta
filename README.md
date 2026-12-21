@@ -54,7 +54,7 @@ An intelligent personal finance and cashflow management platform designed to hel
 [![K-Means](https://img.shields.io/badge/K--Means-1F2937?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html)
 
 
-[Live Demo](https://moibirr.onrender.com/)
+[Live Demo](https://moibirr-2955.onrender.com/)
 
 #### eHospital for Harar City | Final Year Project
 
